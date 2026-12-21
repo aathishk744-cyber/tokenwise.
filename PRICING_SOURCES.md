@@ -1,28 +1,77 @@
-# Pricing Sources and Data Quality
 
-## Current status
-**The prices in the application catalogue are illustrative demo values, not verified live provider prices.** They must not be used as a purchasing quote or represented as current provider pricing.
+# TokenWise Pricing Sources
 
-Before using this tool for real purchasing decisions, verify each model's current input, output, cached-input, batch, and committed-capacity pricing directly with the provider. Record the verification date, currency, billing unit, region, and any tier/volume conditions.
+Verification date: December 21, 2026
 
-## Official provider pricing pages to verify
-- OpenAI: https://openai.com/api/pricing/
-- Anthropic: https://www.anthropic.com/pricing
-- Google Gemini API: https://ai.google.dev/gemini-api/docs/pricing
-- Mistral: https://mistral.ai/pricing
-- DeepSeek: https://api-docs.deepseek.com/quick_start/pricing
+All rates are USD per million tokens.
 
-For hosted open-weight models, pricing depends on the selected hosting provider and deployment configuration. Add the exact provider's official pricing URL before including those rates as verified.
+## Official sources
 
-## Required catalogue metadata for production
-For every model, record:
-- Provider and exact model identifier
-- Input price per million tokens
-- Output price per million tokens
-- Cached input price and cache write/read conditions, if applicable
-- Batch discount and eligibility conditions, if applicable
-- Committed-capacity discount and minimum commitment, if applicable
-- Currency, region, effective date, and source URL
+- OpenAI: https://developers.openai.com/api/docs/pricing
+- Anthropic: https://platform.claude.com/docs/en/about-claude/pricing
+- Google Gemini Developer API: https://ai.google.dev/gemini-api/docs/pricing
+- Mistral: https://docs.mistral.ai/inference/pricing
+- DeepSeek: https://api-docs.deepseek.com/quick_start/pricing/
+- Together AI: https://www.together.ai/pricing
 
-## Application disclosure
-Keep the in-product pricing disclaimer visible until the catalogue has been verified. Do not imply that the application fetches live provider prices unless that feature is implemented and tested.
+## Pricing methodology
+
+The catalog uses standard global API pricing, not subscription prices.
+
+OpenAI:
+- Uses short-context standard rates.
+- Batch API rates are separately published.
+- Prompt-cache write charges are not included.
+
+Anthropic:
+- Uses first-party Claude API rates.
+- Batch API provides a 50% input/output discount.
+- Cache-write fees are not included.
+- Haiku 5.5 rates shown are for prompts up to 100,000 tokens.
+
+Google:
+- Uses Gemini Developer API pricing.
+- Carbon and Neon use implicit caching.
+- Gemini 3.8 Flash introductory rates expire December 31, 2026.
+- Gemini 3.8 Flash standard rates double on January 1, 2027.
+- Cache storage is billed separately.
+
+Mistral:
+- Uses published global standard rates.
+- Mistral 5 Flash and Nano are preview models.
+- No unverified batch discount is applied.
+
+DeepSeek:
+- Uses official API pricing.
+- Peak and off-peak rates differ.
+- The third catalog entry is an off-peak pricing profile, not a separate model.
+- No batch discount is assumed.
+
+Together AI:
+- Uses Together AI serverless inference rates.
+- Model prices are specific to Together AI hosting.
+- No batch discount is assumed.
+
+## Calculator limitations
+
+The calculator currently supports:
+- Input token pricing
+- Output token pricing
+- Cached input pricing
+- Batch input/output pricing
+- Model-specific feature support
+
+It does not currently calculate:
+- Cache-write charges
+- Cache storage fees
+- Regional pricing premiums
+- Long-context pricing tiers
+- Tool and grounding fees
+- Taxes
+- Dynamic DeepSeek peak/off-peak selection
+
+The committed-capacity optimization must not be treated as a universal provider discount.
+
+## Maintenance
+
+Review the official links regularly. Update model IDs, prices, feature flags, verification date and this document whenever provider pricing changes.
