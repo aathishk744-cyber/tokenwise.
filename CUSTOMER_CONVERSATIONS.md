@@ -1,32 +1,36 @@
 # Customer Conversations
 
-## Evidence status
-No verified customer interview transcripts or notes have been supplied for this project. This file intentionally does not invent conversations, customer names, quotes, dates, or validation outcomes.
+## Conversation Round 1 --- 21 December 2026
 
-## Conversation log template
-Copy this section once per real conversation.
+**Participants:** Ritu, Manj, and Nagarjun
 
-### Conversation [number]
-- Date:
-- Participant role (avoid unnecessary personal details):
-- How participant matches target user:
-- Problem they described:
-- Current workflow/tool:
-- Frequency and impact of the problem:
-- What they tried during the TokenWise demo:
-- Confusing or missing functionality:
-- Trust concerns about price estimates:
-- Exact quote (only with permission):
-- Follow-up requested:
-- What changed in the product as a result:
+**Format:** Informal feedback conversations about the TokenWise project.
 
-## Interview questions
-1. How do you estimate LLM costs today?
-2. Which usage assumptions are hardest to obtain?
-3. How do you compare model quality against cost?
-4. What would make you trust or reject an optimization suggestion?
-5. Which integrations or reports would be necessary?
-6. Would you use this in a real purchasing or architecture decision? Why or why not?
+### Feedback received
 
-## Submission note
-If the assignment requires three customer conversations, conduct and document three genuine conversations. Do not submit this template as evidence that the conversations occurred.
+The participants said that TokenWise could help businesses manage costs
+and operations more efficiently.
+
+They also raised an important concern: they could not yet fully trust
+the reliability of the cost estimates and optimization recommendations.
+
+### Key learning
+
+Potential users may see value in TokenWise, but they need evidence that
+its estimates and recommendations are reliable before depending on them
+for business decisions.
+
+### Product improvements identified
+
+1.  Verify model pricing against official provider pricing sources.
+2.  Explain how each cost estimate is calculated.
+3.  Clearly display assumptions and limitations.
+4.  Validate optimization recommendations with repeatable tests and
+    real-world feedback.
+
+### Status and limitations
+
+Three informal feedback conversations were completed on 21 December
+2026. These conversations provide early qualitative feedback, not proof
+of paying-customer demand or product-market fit. Further validation with
+additional users is needed.
