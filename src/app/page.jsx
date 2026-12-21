@@ -665,11 +665,8 @@ export default function Home() {
       analyzeWorkload(workload);
 
       // Do not store a temporary client-side ID.
-      const {
-        id: ignoredId,
-        ...workloadPayload
-      } = workload;
-
+    const workloadPayload = { ...workload };
+delete workloadPayload.id;
       // Insert workload into Supabase.
       const {
         data,

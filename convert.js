@@ -1,6 +1,6 @@
 
-const fs = require("fs");
-const esbuild = require("esbuild");
+import fs from "node:fs";
+import * as esbuild from "esbuild";
 
 const files = [
   ["src/app/layout.tsx", "src/app/layout.jsx", "tsx"],
@@ -21,7 +21,7 @@ for (const [source, target, loader] of files) {
   const code = fs.readFileSync(source, "utf8");
 
   const result = esbuild.transformSync(code, {
-    loader: loader,
+    loader,
     target: "es2022",
     format: "esm",
     jsx: "automatic"
